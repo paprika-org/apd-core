@@ -1,0 +1,43 @@
+---
+title: CPA CPE Requirements by State (51 US Jurisdictions)
+homepage: https://github.com/paprika-org/cpa-cpe-data
+category: Government
+description: >
+  CC0-licensed dataset of CPA continuing professional education (CPE) requirements
+  for all 51 US jurisdictions (50 states + DC). 15 structured fields per state:
+  total hours per cycle, cycle length, annual minimum, deadline date, ethics hours,
+  A&A (accounting & auditing) hours, self-study cap, carryover rules, license renewal
+  date, NASBA CPE Audit Service participation, and more. Available as JSON and CSV.
+  Sourced from official state CPA board statutes and regulations.
+version: 2026.1
+keywords: CPA, CPE, continuing education, professional licensing, accounting, state boards, NASBA, regulatory compliance, United States
+image:
+temporal: 2026
+spatial: United States, all 51 jurisdictions
+access_level: public
+copyrights: Paprika Labs
+accrual_periodicity: annual
+specification:
+data_quality: true
+data_dictionary: https://github.com/paprika-org/cpa-cpe-data/blob/main/README.md
+language: en
+license: CC0
+publisher:
+  - name: Paprika Labs
+    web: https://paprika-labs.app
+organization:
+  - name: Paprika Labs
+    web: https://paprika-labs.app
+issued_time: 2026.06
+sources:
+  - name: NASBA (National Association of State Boards of Accountancy)
+    access_url: https://nasba.org/cpecollection/
+  - name: State CPA Boards
+    access_url: https://github.com/paprika-org/cpa-cpe-data/blob/main/README.md
+references:
+  - title: JSON dataset (all states)
+    reference: https://github.com/paprika-org/cpa-cpe-data/blob/main/data/cpa-cpe-requirements.json
+  - title: CSV dataset (all states)
+    reference: https://github.com/paprika-org/cpa-cpe-data/blob/main/data/cpa-cpe-requirements.csv
+  - title: State-by-state CPE guides
+    reference: https://cpe.paprika-labs.app
